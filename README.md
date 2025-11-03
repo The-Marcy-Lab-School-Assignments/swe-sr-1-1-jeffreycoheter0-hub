@@ -29,13 +29,21 @@ Imagine you are teaching a brand new programmer a brief lesson about functions a
 Below, we've provided an outline for your response but feel free to modify it as you see fit.
 
 ### Response
+According to MDN, a function is a "subprogram" that can be called by code external (or internal, in the case of recursion) to the function. You can think of a function like a bookmark. You have an idea where you left off in the book but can't remember specifacally what, instead of re-read the book you would typically bookmark what you want to remember. In code you have "idea" saved, and you can find exactly why you bookmarked it"the function".
+
 
 [Replace with your explanation of the concept with an analogy]
 
 Check out this example:
 
 ```js
-// Add your example here
+const bookmark = (pageNum) => {
+    return `You bookmarked ${pageNum}`;
+};
+
+bookmark(pageFive);
 ```
 
 [Replace with your explanation of the example and explanation of the syntax]
+
+The code block is the "bookmark" function itself, it will bookmark page Five in the example above. "Page Number" is different to "pageFive". PageNum is the placeholder name that is in the parameter. Does not need that exact name, but i placed it in the number so we have an idea of what the code is trying to use to make it work. What "return" does is it gives you the result of "You bookmarked page five". It is the end result of the function.
